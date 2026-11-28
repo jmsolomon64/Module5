@@ -4,12 +4,7 @@
 #include "Pet.h"
 
 using namespace std;
-/*
-Dobby
-2
-Kreacher
-3
-Scottish Fold*/
+
 void handleArgs(int argc, char* argv[], string &petName, string& catName, string& catBreed, int& petAge, int& catAge) {
     if(argc != 6) throw new std::runtime_error("Need 5 arguments total or none at all");
     petName = argv[1];

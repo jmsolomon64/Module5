@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+
 using namespace std;
 
 class Pet {
@@ -8,21 +9,13 @@ class Pet {
 		int petAge;
 
 	public:
-		void SetName(string userName) {
-            this->petName = userName;
-        }
+		void SetName(string userName) { this->petName = userName; }
 
-		string GetName() {
-            return this->petName;
-        }
+		string GetName() { return this->petName; }
 
-		void SetAge(int userAge) {
-            this->petAge = userAge;
-        }
+		void SetAge(int userAge) { this->petAge = userAge; }
 
-		int GetAge() {
-            return this->petAge;
-        }
+		int GetAge() { return this->petAge; }
 
 		void PrintInfo() {
         cout << "Pet Information: " << endl;
@@ -36,11 +29,7 @@ class Cat : public Pet {
 		string catBreed;
 
 	public:
-		void SetBreed(string userBreed) {
-            this->catBreed = userBreed;
-        }
+		void SetBreed(string userBreed) { this->catBreed = userBreed; }
 
-		string GetBreed() {
-            return this->catBreed;
-        }
+		string GetBreed() { return this->catBreed; }
 };
